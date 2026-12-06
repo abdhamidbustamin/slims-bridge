@@ -13,7 +13,7 @@ Dulu bernama **KCL Jembatan** — dibangun untuk integrasi e-Perpus [Kampus Cerd
 
 | | |
 |---|---|
-| Versi | **1.2.1** — lihat [CHANGELOG](CHANGELOG.md) |
+| Versi | **1.3.0** — lihat [CHANGELOG](CHANGELOG.md) |
 | Diuji pada | SLiMS **9.8.0** (Bulian), PHP 8.1+ (fitur `never`, `match`, *first-class callable*) |
 | Sifat | **Baca-saja** — tidak pernah menulis ke tabel inti SLiMS |
 | Lisensi | [MIT](LICENSE) |
@@ -40,7 +40,8 @@ Parameter, bentuk jawaban, dan kode galat lengkap: **[docs/API.md](docs/API.md)*
 
 ## Pasang cepat
 
-1. Salin folder [`kcl_jembatan/`](kcl_jembatan) ke `<akar SLiMS>/plugins/kcl_jembatan/`.
+1. Salin folder [`slims_bridge/`](slims_bridge) ke `<akar SLiMS>/plugins/slims_bridge/`.
+   Sudah memasang versi lama di folder `kcl_jembatan`? Ikuti [INSTALASI §3](docs/INSTALASI.md#3-memperbarui-ke-versi-baru).
 2. Admin SLiMS → **Sistem › Plugin** → aktifkan **SLiMS Bridge**.
 3. **Sistem › SLiMS Bridge** → **Buat token** → salin token (tampil sekali) ke konfigurasi aplikasi Anda.
 4. (Disarankan) isi **IP diizinkan** dengan IP server aplikasi klien.
@@ -64,9 +65,9 @@ Contoh klien PHP, Laravel, Python, Node.js: **[docs/CONTOH-KLIEN.md](docs/CONTOH
 
 ## Tentang nama `kcl_…`
 
-Folder `kcl_jembatan`, awalan rute `kcl/`, header `X-KCL-Token`, dan tabel `kcl_jembatan_*` sengaja dipertahankan
-dari nama lama: SLiMS mengenali plugin dari jalur foldernya, sehingga instalasi yang sudah berjalan bisa diperbarui
-tanpa aktivasi ulang (yang akan menghapus token) dan klien lama tetap jalan.
+Sejak 1.3.0 foldernya `slims_bridge`. Awalan rute `kcl/`, header `X-KCL-Token`, tabel `kcl_jembatan_*`, dan
+namespace `KclJembatan` sengaja dipertahankan dari nama lama ("KCL Jembatan"): klien yang sudah ada tetap jalan
+tanpa diubah, dan token yang sudah dibuat tetap berlaku setelah pindah folder.
 
 ## Kontribusi
 

@@ -1,5 +1,12 @@
 # Riwayat Versi
 
+## 1.3.0 — 2026-12-06
+- Folder plugin `kcl_jembatan/` → **`slims_bridge/`**, berkas utama `slims_bridge.plugin.php`.
+- Penjaga: bila kelas `KclJembatan\Api` sudah termuat (salinan lain aktif), plugin melewati dirinya alih-alih fatal.
+- Rute `kcl/…`, header `X-KCL-Token`, tabel `kcl_jembatan_*` tidak berubah — klien tetap jalan, token tetap berlaku
+  bila plugin lama dimatikan dengan **Cancel** pada pertanyaan *Run Migration* (lihat INSTALASI §3b).
+- Dokumentasi: koreksi — mematikan plugin hanya menghapus tabel bila *Run Migration* dijawab OK.
+
 ## 1.2.1 — 2026-12-06
 - Berganti nama tampilan **KCL Jembatan → SLiMS Bridge** (menu Sistem, halaman pengaturan, pesan galat 503).
 - Folder `kcl_jembatan`, rute `kcl/…`, header `X-KCL-Token`, dan tabel `kcl_jembatan_*` tidak berubah — pembaruan

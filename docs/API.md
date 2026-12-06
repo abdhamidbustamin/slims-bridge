@@ -1,4 +1,4 @@
-# Referensi API — SLiMS Bridge 1.2.1
+# Referensi API — SLiMS Bridge 1.3.0
 
 ## Dasar
 
@@ -80,7 +80,7 @@ Parameter: —
 { "data": {
   "versi_slims": "v9.8.0", "nama_slims": "SLiMS 9 (Bulian D Ace)",
   "zona_waktu": "Asia/Jakarta", "waktu_server": "2026-12-06T08:35:10+07:00",
-  "versi_php": "8.5.13", "versi_db": "8.0.40", "versi_plugin": "1.2.1"
+  "versi_php": "8.5.13", "versi_db": "8.0.40", "versi_plugin": "1.3.0"
 } }
 ```
 

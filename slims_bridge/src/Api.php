@@ -21,7 +21,7 @@ use Throwable;
  */
 final class Api
 {
-    public const VERSI = '1.2.1';
+    public const VERSI = '1.3.0';
 
     private const LAJU_MAKS = 120;
     private const PER_HALAMAN_BAWAAN = 100;
